@@ -414,6 +414,12 @@ window.MONTH_PHOTOS = [
     "ext": "webp"
   },
   {
+    "id": 490,
+    "month": 4,
+    "date": "2026-04-06",
+    "ext": "webp"
+  },
+  {
     "id": 248,
     "month": 4,
     "date": "2026-04-07",
@@ -1476,7 +1482,7 @@ window.MONTH_PHOTOS = [
     "ext": "webp"
   },
   {
-    "id": 474,
+    "id": 515,
     "month": 11,
     "date": "2026-11-01",
     "ext": "webp"
