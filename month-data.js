@@ -1554,6 +1554,24 @@ window.MONTH_PHOTOS = [
     "ext": "webp"
   },
   {
+    "id": 512,
+    "month": 11,
+    "date": "2026-11-24",
+    "ext": "webp"
+  },
+  {
+    "id": 513,
+    "month": 11,
+    "date": "2026-11-24",
+    "ext": "webp"
+  },
+  {
+    "id": 514,
+    "month": 11,
+    "date": "2026-11-24",
+    "ext": "webp"
+  },
+  {
     "id": 91,
     "month": 11,
     "date": "2026-11-26",
